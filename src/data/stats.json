@@ -1,0 +1,6 @@
+[
+  { "value": "50+",      "label": "Active members",                       "note": "Irvine High School chapter" },
+  { "value": "2+",       "label": "Community outreach sites",             "note": "Culverdale, Wilson" },
+  { "value": "Multiple", "label": "University & aerospace connections",   "note": "UCI, UCLA, UCSD, Caltech, AIAA" },
+  { "value": "Multiple", "label": "Hands-on engineering projects",        "note": "Gliders, rockets, CAD, simulation" }
+]

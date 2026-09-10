@@ -1,0 +1,33 @@
+[
+  {
+    "group": "Universities",
+    "items": [
+      { "name": "University of California, Irvine (UCI)", "relationship": "Connected with" },
+      { "name": "UCLA", "relationship": "Connected with" },
+      { "name": "UC San Diego", "relationship": "Connected with" },
+      { "name": "Caltech", "relationship": "Connected with" }
+    ]
+  },
+  {
+    "group": "Aerospace organizations",
+    "items": [
+      { "name": "AIAA", "relationship": "Connected with" },
+      { "name": "AIAA Orange County", "relationship": "Connected with" },
+      { "name": "UCI AIAA Student Branch", "relationship": "Educational collaboration" }
+    ]
+  },
+  {
+    "group": "Industry",
+    "items": [
+      { "name": "VAST Space", "relationship": "Hosted by — Long Beach facility tour" }
+    ]
+  },
+  {
+    "group": "Community",
+    "items": [
+      { "name": "America On Track", "relationship": "Outreach partner" },
+      { "name": "Emerging Leaders for Civic Engagement", "relationship": "Outreach partner" },
+      { "name": "Discovery Cube Orange County", "relationship": "Volunteered with" }
+    ]
+  }
+]
