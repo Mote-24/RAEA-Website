@@ -1,0 +1,150 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-display: "Archivo Variable", "Archivo", system-ui, sans-serif;
+    --font-body: "Public Sans Variable", "Public Sans", system-ui, sans-serif;
+    --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+    --sheet-line: #CBD5E1;
+    --sheet-line-strong: #A3B2C6;
+    --ease-draft: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: rgba(37, 99, 235, 0.18);
+  }
+
+  body {
+    @apply bg-paper-100 text-ink-900 font-sans antialiased;
+    font-feature-settings: "ss01", "cv05";
+  }
+
+  /* Browser surfaces themed from the palette, not left at defaults. */
+  ::selection { background: #0B1F3A; color: #F8FAFC; }
+  ::-moz-selection { background: #0B1F3A; color: #F8FAFC; }
+
+  * { caret-color: #2563EB; }
+
+  :focus-visible {
+    outline: 2px solid #2563EB;
+    outline-offset: 3px;
+    border-radius: 1px;
+  }
+
+  a { text-underline-offset: 0.22em; text-decoration-thickness: from-font; }
+
+  ::marker { color: #6C82A3; }
+
+  @supports selector(::-webkit-scrollbar) {
+    ::-webkit-scrollbar { width: 12px; height: 12px; }
+    ::-webkit-scrollbar-track { background: #DFE6EE; }
+    ::-webkit-scrollbar-thumb {
+      background: #6C82A3;
+      border: 3px solid #DFE6EE;
+      border-radius: 0;
+    }
+    ::-webkit-scrollbar-thumb:hover { background: #4A6285; }
+  }
+  html { scrollbar-color: #6C82A3 #DFE6EE; scrollbar-width: thin; }
+
+  /* Numerals in specification tables align in columns. */
+  table, .tnum { font-variant-numeric: tabular-nums; }
+}
+
+@layer components {
+  /* A drafting sheet: hairline border, corner ticks, optional grid. */
+  .sheet {
+    position: relative;
+    background: #F8FAFC;
+    border: 1px solid var(--sheet-line-strong);
+  }
+
+  /* impeccable-disable-next-line codex-grid-background -- drafting sheet is the committed visual world; these two rules only ever sit on surfaces presented as sheets or photo plates */
+  .sheet-grid {
+    background-image:
+      linear-gradient(to right, rgba(11, 31, 58, 0.045) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(11, 31, 58, 0.045) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
+  /* impeccable-disable-next-line codex-grid-background -- hero is literally a drawing sheet */
+  .sheet-grid-coarse {
+    background-image:
+      linear-gradient(to right, rgba(11, 31, 58, 0.07) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(11, 31, 58, 0.07) 1px, transparent 1px);
+    background-size: 120px 120px;
+  }
+
+  /* Drafting notation: sheet numbers, revision letters, dimensions. */
+  /* Short drafting labels: sheet numbers, revision letters, field names. */
+  .notation {
+    @apply font-mono uppercase tracking-drafting;
+    font-size: 0.6875rem;
+    line-height: 1.5;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Same voice, sentence case: captions, credits, and anything longer than a
+     few words, where all-caps stops being readable. */
+  .notation-lc {
+    @apply font-mono;
+    font-size: 0.75rem;
+    line-height: 1.55;
+    letter-spacing: 0.01em;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .rule-hair { border-color: var(--sheet-line); }
+
+  /* Dimension line with terminating ticks, used to measure a block of content. */
+  .dimension {
+    position: relative;
+    border-top: 1px solid var(--sheet-line-strong);
+  }
+  .dimension::before,
+  .dimension::after {
+    content: "";
+    position: absolute;
+    top: -5px;
+    width: 1px;
+    height: 11px;
+    background: var(--sheet-line-strong);
+  }
+  .dimension::before { left: 0; }
+  .dimension::after { right: 0; }
+
+  .link-draft {
+    @apply text-ink-900 underline decoration-ink-300 transition-colors duration-200;
+  }
+  .link-draft:hover { @apply text-signal decoration-signal; }
+}
+
+@layer utilities {
+  .ease-draft { transition-timing-function: var(--ease-draft); }
+  .balance { text-wrap: balance; }
+  .pretty { text-wrap: pretty; }
+}
+
+/* One authored moment: the hero sheet is drawn, once, on arrival. */
+@keyframes draw-x { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes draw-y { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+@keyframes lift { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes trace { to { stroke-dashoffset: 0; } }
+
+.draw-x { transform-origin: left center; animation: draw-x 900ms var(--ease-draft) both; }
+.draw-y { transform-origin: top center; animation: draw-y 900ms var(--ease-draft) both; }
+.lift { animation: lift 700ms var(--ease-draft) both; }
+.trace { stroke-dasharray: var(--len, 1200); stroke-dashoffset: var(--len, 1200); animation: trace 2400ms var(--ease-draft) 350ms both; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .draw-x, .draw-y, .lift, .trace {
+    animation: none !important;
+    transform: none !important;
+    stroke-dashoffset: 0 !important;
+    opacity: 1 !important;
+  }
+}
