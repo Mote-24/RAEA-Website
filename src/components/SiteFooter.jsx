@@ -8,7 +8,7 @@ export default function SiteFooter() {
       <div className="mx-auto max-w-[78rem] px-5 sm:px-8 py-12">
         <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.35fr)]">
           <div>
-            <Wordmark className="h-8 text-paper" />
+            <Wordmark className="h-8 text-paper" tone="paper" />
             <p className="mt-4 max-w-[38ch] text-ink-200">
               Rocketry and Aviation Engineering Association
             </p>
