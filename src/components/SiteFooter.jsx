@@ -27,9 +27,23 @@ export default function SiteFooter() {
               <div className="flex gap-4">
                 <dt className="notation w-24 shrink-0 pt-1 text-ink-300">Social</dt>
                 <dd className="text-ink-200">
-                  LinkedIn <span className="text-ink-300">[INSERT URL]</span>
+                  
+                    href="https://www.linkedin.com/company/133456220/"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="link-draft text-paper decoration-ink-600"
+                  >
+                    LinkedIn
+                  </a>
                   <span className="mx-2 text-ink-400" aria-hidden="true">/</span>
-                  Instagram <span className="text-ink-300">[INSERT URL]</span>
+                  
+                    href="https://www.instagram.com/ihsraea/"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="link-draft text-paper decoration-ink-600"
+                  >
+                    Instagram
+                  </a>
                 </dd>
               </div>
               <div className="flex gap-4">
