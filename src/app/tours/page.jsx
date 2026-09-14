@@ -36,7 +36,7 @@ const tours = [
     cadence: "One-off visit",
     status: "Completed",
     lede: "RAEA members toured VAST Space's facility and saw how a commercial space station moves from design into manufacturing.",
-    photos: [{ src: "", caption: "Photographs from this visit have not been filed yet." }],
+    photos: [{ src: "/photos/vast-haven1.avif", caption: "Photographs from this visit have not been filed yet." }],
     covered: [
       "Haven-1 space station development",
       "Commercial spaceflight",
