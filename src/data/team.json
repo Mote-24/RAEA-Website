@@ -7,16 +7,16 @@
   },
   {
     "name": "Arnav Mote",
-    "role": "Co-President",
-    "bio": "Co-leads RAEA alongside the President. Oversees project development, membership strategy, and chapter expansion.",
+    "role": "Vice President",
+    "bio": "Works alongside the President on project development, membership strategy, and chapter expansion.",
     "confirmed": true
   },
-  { "name": "[INSERT]", "role": "Vice President", "bio": "", "confirmed": false },
-  { "name": "[INSERT]", "role": "Secretary", "bio": "", "confirmed": false },
-  { "name": "[INSERT]", "role": "Treasurer", "bio": "", "confirmed": false },
-  { "name": "[INSERT]", "role": "Engineering Lead", "bio": "", "confirmed": false },
-  { "name": "[INSERT]", "role": "Projects Lead", "bio": "", "confirmed": false },
-  { "name": "[INSERT]", "role": "Outreach Lead", "bio": "", "confirmed": false },
-  { "name": "[INSERT]", "role": "Communications Lead", "bio": "Social media and events coordination.", "confirmed": false },
-  { "name": "[INSERT]", "role": "Chapter Presidents", "bio": "Listed as chapters are established.", "confirmed": false }
+  { "name": "Anish Kumar", "role": "Secretary", "bio": "", "confirmed": true },
+  { "name": "Chase Le", "role": "Treasurer", "bio": "", "confirmed": true },
+  {
+    "name": "Nicolas Tsai",
+    "role": "Publicist",
+    "bio": "Social media and events coordination.",
+    "confirmed": true
+  },
 ]
