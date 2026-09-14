@@ -48,7 +48,7 @@ const featured = [
       { k: "Covered", v: "Commercial spaceflight, aerospace manufacturing, spacecraft hardware" },
       { k: "Also", v: "Human spaceflight and engineering careers" },
     ],
-    photo: { src: "", caption: "Photographs from this visit have not been filed yet." },
+    photo: { src: "/photos/vast-haven1.avif", caption: "Photographs from this visit have not been filed yet." },
     href: "/tours",
     cta: "Tours",
   },
