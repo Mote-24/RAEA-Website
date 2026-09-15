@@ -43,6 +43,7 @@ export default function LeadershipPage() {
         </ul>
       </Section>
 
+      {open.length > 0 && (
       <Section
         label="Open positions"
         title="Roles being filled."
@@ -65,6 +66,7 @@ export default function LeadershipPage() {
           <Action href="/get-involved">Get involved</Action>
         </div>
       </Section>
+      )}
     </>
   );
 }
