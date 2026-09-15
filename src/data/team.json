@@ -11,12 +11,22 @@
     "bio": "Works alongside the President on project development, membership strategy, and chapter expansion.",
     "confirmed": true
   },
-  { "name": "Anish Kumar", "role": "Secretary", "bio": "", "confirmed": true },
-  { "name": "Chase Le", "role": "Treasurer", "bio": "", "confirmed": true },
+  {
+    "name": "Anish Kumar",
+    "role": "Secretary",
+    "bio": "",
+    "confirmed": true
+  },
+  {
+    "name": "Chase Le",
+    "role": "Treasurer",
+    "bio": "",
+    "confirmed": true
+  },
   {
     "name": "Nicolas Tsai",
     "role": "Publicist",
     "bio": "Social media and events coordination.",
     "confirmed": true
-  },
+  }
 ]
