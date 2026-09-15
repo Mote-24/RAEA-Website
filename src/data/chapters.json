@@ -3,16 +3,54 @@
     "school": "Irvine High School",
     "city": "Irvine, CA",
     "status": "Founding chapter",
-    "established": "Est. 2025",
-    "founder": "",
+    "lead": "",
+    "email": "",
+    "instagram": "",
     "active": true
   },
   {
     "school": "Yorba Linda High School",
     "city": "Yorba Linda, CA",
-    "status": "In development — founding in progress",
-    "established": "Fall 2026",
-    "founder": "Albert Lee",
-    "active": false
+    "status": "Chapter",
+    "lead": "Albert Lee",
+    "email": "ylraea20@gmail.com",
+    "instagram": "ylhsraea",
+    "active": true
+  },
+  {
+    "school": "Cypress High School",
+    "city": "Cypress, CA",
+    "status": "Chapter",
+    "lead": "Sankalp Patel and Jay Chauhan",
+    "email": "cypresshsraea@gmail.com",
+    "instagram": "cypressraea",
+    "active": true
+  },
+  {
+    "school": "Trabuco High School",
+    "city": "California",
+    "status": "Chapter",
+    "lead": "Deepali Srinivas",
+    "email": "",
+    "instagram": "",
+    "active": true
+  },
+  {
+    "school": "Beckman High School",
+    "city": "California",
+    "status": "Chapter",
+    "lead": "Aadvik Sivaprakash",
+    "email": "",
+    "instagram": "",
+    "active": true
+  },
+  {
+    "school": "Crean Lutheran High School",
+    "city": "California",
+    "status": "Chapter",
+    "lead": "Isaac Choi",
+    "email": "",
+    "instagram": "",
+    "active": true
   }
 ]
