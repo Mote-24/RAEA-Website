@@ -41,7 +41,7 @@ export default function ChaptersPage() {
         cells={[
           { k: "Chapters", v: String(chapters.length) },
           { k: "Founding", v: "Irvine HS" },
-          { k: "In dev", v: "Yorba Linda HS" },
+          { k: "States", v: String(new Set(chapters.map((c) => c.city.split(", ")[1]).filter(Boolean)).size) },
           { k: "Rev", v: "2026-A" },
         ]}
       />
@@ -89,7 +89,7 @@ export default function ChaptersPage() {
               <th scope="col" className="notation py-2.5 pr-6 font-normal text-ink-500">School</th>
               <th scope="col" className="notation py-2.5 pr-6 font-normal text-ink-500">Location</th>
               <th scope="col" className="notation py-2.5 pr-6 font-normal text-ink-500">Status</th>
-              <th scope="col" className="notation py-2.5 font-normal text-ink-500">Since</th>
+              <th scope="col" className="notation py-2.5 font-normal text-ink-500">Standing</th>
             </tr>
           </thead>
           <tbody>
@@ -101,9 +101,9 @@ export default function ChaptersPage() {
                 <td className="py-3 pr-6 text-ink-700">{c.city}</td>
                 <td className="py-3 pr-6 text-ink-700">
                   {c.status}
-                  {c.founder && (
+                  {(c.founder || c.lead) && (
                     <span className="notation-lc mt-0.5 block text-ink-500">
-                      Founder: {c.founder}
+                      Lead: {c.founder || c.lead}
                     </span>
                   )}
                 </td>
@@ -113,7 +113,7 @@ export default function ChaptersPage() {
                       c.active ? "border-signal text-signal" : "border-ink-300 text-ink-500"
                     }`}
                   >
-                    {c.established}
+                    {c.established || (c.active ? "Active" : "Forming")}
                   </span>
                 </td>
               </tr>

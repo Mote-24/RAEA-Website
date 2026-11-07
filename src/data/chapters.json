@@ -9,40 +9,76 @@
     "active": true
   },
   {
-    "school": "Yorba Linda High School",
-    "city": "Yorba Linda, CA",
     "status": "Chapter",
     "lead": "Albert Lee",
     "email": "ylraea20@gmail.com",
     "instagram": "ylhsraea",
-    "active": true
+    "active": true,
+    "school": "Yorba Linda High School",
+    "city": "Yorba Linda, CA"
   },
   {
-    "school": "Cypress High School",
-    "city": "Cypress, CA",
     "status": "Chapter",
     "lead": "Sankalp Patel and Jay Chauhan",
     "email": "cypresshsraea@gmail.com",
     "instagram": "cypressraea",
-    "active": true
+    "active": true,
+    "school": "Cypress High School",
+    "city": "Cypress, CA"
   },
   {
-    "school": "Trabuco High School",
-    "city": "California",
+    "status": "Chapter",
+    "lead": "",
+    "email": "",
+    "instagram": "",
+    "active": true,
+    "school": "Santiago High School",
+    "city": "Corona, CA"
+  },
+  {
+    "status": "Chapter",
+    "lead": "",
+    "email": "",
+    "instagram": "",
+    "active": true,
+    "school": "Woodbridge High School",
+    "city": "Irvine, CA"
+  },
+  {
+    "status": "Chapter",
+    "lead": "",
+    "email": "",
+    "instagram": "",
+    "active": true,
+    "school": "Centennial High School",
+    "city": "Frisco, TX"
+  },
+  {
+    "status": "Chapter",
+    "lead": "",
+    "email": "",
+    "instagram": "",
+    "active": true,
+    "school": "North Broward Preparatory School",
+    "city": "Coconut Creek, FL"
+  },
+  {
     "status": "Chapter",
     "lead": "Deepali Srinivas",
     "email": "",
     "instagram": "",
-    "active": true
+    "active": true,
+    "school": "Trabuco Hills High School",
+    "city": "Mission Viejo, CA"
   },
   {
-    "school": "Beckman High School",
-    "city": "California",
     "status": "Chapter",
     "lead": "Aadvik Sivaprakash",
     "email": "",
     "instagram": "",
-    "active": true
+    "active": true,
+    "school": "Beckman High School",
+    "city": "Irvine, CA"
   },
   {
     "school": "Crean Lutheran High School",
