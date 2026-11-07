@@ -121,6 +121,7 @@ export default function RequestForm({ id, subject, fields, submitLabel = "Send",
         <p className="notation text-ink-500">Required fields marked *</p>
       </div>
 
+      <div aria-live="polite">
       {state === "error" && (
         <p role="alert" className="mt-4 border border-oxide/40 bg-paper-100 p-3 text-sm text-oxide">
           {error} Send the same details to{" "}
@@ -131,10 +132,15 @@ export default function RequestForm({ id, subject, fields, submitLabel = "Send",
         </p>
       )}
       {state === "mail" && (
-        <p role="status" className="mt-4 border border-ink-200 bg-paper-100 p-3 text-sm text-ink-700">
-          Your email client should be opening with this message ready to send to {CONTACT_EMAIL}.
+        <p className="mt-4 border border-ink-200 bg-paper-100 p-3 text-sm text-ink-700">
+          If an email draft didn&rsquo;t open, send the same details to{" "}
+          <a href={`mailto:${CONTACT_EMAIL}`} className="underline">
+            {CONTACT_EMAIL}
+          </a>
+          . Your answers are still in the form above.
         </p>
       )}
+      </div>
     </form>
   );
 }

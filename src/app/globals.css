@@ -34,6 +34,10 @@
     border-radius: 1px;
   }
 
+  /* Keep fields clear of the sticky header when the browser scrolls to an
+     invalid one on submit, or when focus moves to it. */
+  input, select, textarea { scroll-margin-top: 96px; }
+
   a { text-underline-offset: 0.22em; text-decoration-thickness: from-font; }
 
   ::marker { color: #6C82A3; }
