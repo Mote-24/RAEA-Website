@@ -1,4 +1,4 @@
-import { PageHead, Section, Action, Note } from "@/components/Sheet";
+import { PageHead, Section, Action } from "@/components/Sheet";
 import events from "@/data/events.json";
 
 export const metadata = {
@@ -22,15 +22,8 @@ export default function EventsPage() {
         ]}
       />
 
-      <Section label="Upcoming" title="Nothing scheduled yet." tone="sheet">
-        {events.upcoming.length === 0 ? (
-          <Note label="Schedule status">
-            Upcoming events are posted here as soon as dates, locations, and registration are
-            confirmed. <span className="notation text-ink-500">[INSERT]</span> the next event in{" "}
-            <code className="font-mono text-sm text-ink-800">src/data/events.json</code> and it will
-            appear automatically.
-          </Note>
-        ) : (
+      {events.upcoming.length > 0 && (
+      <Section label="Upcoming" title="Coming up." tone="sheet">
           <ul className="border-t border-ink-200">
             {events.upcoming.map((e) => (
               <li key={e.name} className="grid gap-4 border-b border-ink-200 py-5 sm:grid-cols-[12rem_1fr]">
@@ -53,8 +46,8 @@ export default function EventsPage() {
               </li>
             ))}
           </ul>
-        )}
       </Section>
+      )}
 
       <Section label="Archive" title="What RAEA has run." tone="paper">
         <table className="w-full border-collapse text-left">
