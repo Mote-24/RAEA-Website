@@ -52,7 +52,7 @@ export default function OutreachPage() {
             </div>
             <div className="mt-6 flex flex-wrap gap-3">
               <Action href="/partnerships#partner">Request a workshop</Action>
-              <Action href="/get-involved" variant="outline">
+              <Action href="/contact" variant="outline">
                 Get involved
               </Action>
             </div>

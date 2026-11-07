@@ -265,7 +265,7 @@ export default function HomePage() {
           </h2>
           <div className="dimension mt-6 max-w-lg border-ink-600" />
           <div className="mt-7 flex flex-wrap gap-3">
-            <Action href="/get-involved" variant="invert">
+            <Action href="/contact" variant="invert">
               Join RAEA
             </Action>
             <Action href="/chapters#start" variant="ghost">

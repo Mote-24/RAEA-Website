@@ -100,7 +100,7 @@ export default function AboutPage() {
         <SpecTable rows={different} />
         <div className="mt-8 flex flex-wrap gap-3">
           <Action href="/programs">What we do</Action>
-          <Action href="/get-involved" variant="outline">
+          <Action href="/contact" variant="outline">
             Get involved
           </Action>
         </div>

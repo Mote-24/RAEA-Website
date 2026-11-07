@@ -136,7 +136,7 @@ export default function ProjectsPage() {
           ))}
         </ul>
         <div className="mt-8 flex flex-wrap gap-3">
-          <Action href="/get-involved" variant="invert">
+          <Action href="/contact" variant="invert">
             Get involved
           </Action>
           <Action href="/programs" variant="ghost">

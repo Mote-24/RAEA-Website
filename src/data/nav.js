@@ -12,10 +12,7 @@ export const secondaryNav = [
   { href: "/tours", label: "Tours", sheet: "A-08" },
   { href: "/gallery", label: "Gallery", sheet: "A-09" },
   { href: "/partnerships", label: "Partnerships", sheet: "A-10" },
-  { href: "/get-involved", label: "Get Involved", sheet: "A-11" },
-  { href: "/resources", label: "Resources", sheet: "A-12" },
-  { href: "/alumni", label: "Alumni", sheet: "A-13" },
-  { href: "/contact", label: "Contact", sheet: "A-14" },
+  { href: "/contact", label: "Contact", sheet: "A-11" },
 ];
 
 export const allNav = [{ href: "/", label: "Home", sheet: "A-00" }, ...primaryNav, ...secondaryNav];

@@ -63,7 +63,7 @@ export default function LeadershipPage() {
             Members take on leadership by doing the work first — running a build, teaching a session,
             organizing an outreach visit. Tell RAEA which one you want to run.
           </Note>
-          <Action href="/get-involved">Get involved</Action>
+          <Action href="/contact">Get involved</Action>
         </div>
       </Section>
       )}
