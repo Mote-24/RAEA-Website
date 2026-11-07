@@ -1,4 +1,4 @@
-import { PageHead, Section, Note } from "@/components/Sheet";
+import { PageHead, Section } from "@/components/Sheet";
 import Plate from "@/components/Plate";
 import gallery from "@/data/gallery.json";
 
@@ -9,7 +9,6 @@ export const metadata = {
 
 export default function GalleryPage() {
   const filed = gallery.reduce((n, c) => n + c.plates.filter((p) => p.src).length, 0);
-  const pending = gallery.reduce((n, c) => n + c.plates.filter((p) => !p.src).length, 0);
 
   return (
     <>
@@ -20,22 +19,12 @@ export default function GalleryPage() {
         cells={[
           { k: "Categories", v: String(gallery.length) },
           { k: "Filed", v: String(filed) },
-          { k: "Pending", v: String(pending) },
+          { k: "Events", v: String(new Set(gallery.flatMap((c) => c.plates.map((p) => p.event))).size) },
           { k: "Rev", v: "2026-A" },
         ]}
       />
 
       <Section label="Photography" title="Filed by category." tone="sheet">
-        <div className="mb-10 max-w-measure">
-          <Note label="Still to file">
-            {pending} plates are still open — the VAST Space tour, TARC 2027 airframe components, and
-            a chapter meeting. Drop the files into{" "}
-            <code className="font-mono text-sm text-ink-800">/public/photos</code> and set{" "}
-            <code className="font-mono text-sm text-ink-800">src</code> in{" "}
-            <code className="font-mono text-sm text-ink-800">src/data/gallery.json</code>. Every
-            photograph here is RAEA&rsquo;s own — no stock imagery.
-          </Note>
-        </div>
 
         <div className="space-y-10">
           {gallery.map((cat, i) => (
@@ -64,7 +53,7 @@ export default function GalleryPage() {
                             {plate.caption}
                           </span>
                           <span className="mt-2 block">
-                            {plate.event} · {plate.date} · {plate.location}
+                            {[plate.event, plate.date, plate.location].filter(Boolean).join(" · ")}
                           </span>
                         </>
                       }

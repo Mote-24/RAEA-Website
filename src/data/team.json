@@ -1,32 +1,37 @@
 [
   {
     "name": "Neel Mehta",
-    "role": "President",
-    "bio": "President and co-founder of the Irvine High School RAEA chapter. Focus: organization growth, aerospace education, partnerships, chapter expansion, outreach, and project development.",
+    "role": "Co-President",
+    "photo": "/photos/team/neel-mehta.avif",
+    "bio": "Co-founded RAEA at Irvine High School and co-leads the organization. Sets the club's direction, builds relationships with universities and aerospace companies, and drives chapter expansion, outreach, and new projects.",
     "confirmed": true
   },
   {
     "name": "Arnav Mote",
-    "role": "Vice President",
-    "bio": "Works alongside the President on project development, membership strategy, and chapter expansion.",
+    "role": "Co-President",
+    "photo": "/photos/team/arnav-mote.avif",
+    "bio": "Co-leads RAEA alongside Neel. Runs project development and membership strategy, supports new chapters as they launch, and keeps builds, workshops, and tours moving on schedule.",
     "confirmed": true
   },
   {
     "name": "Anish Kumar",
     "role": "Secretary",
-    "bio": "",
+    "photo": "/photos/team/anish-kumar.avif",
+    "bio": "Keeps the club organized. Takes meeting notes, tracks attendance and member records, manages the club calendar, and sends the announcements that tell members what's coming up.",
     "confirmed": true
   },
   {
     "name": "Chase Le",
     "role": "Treasurer",
-    "bio": "",
+    "photo": "/photos/team/chase-le.avif",
+    "bio": "Manages RAEA's budget. Plans fundraisers, tracks spending on rocket parts and build materials, and makes sure every project, competition, and tour is paid for.",
     "confirmed": true
   },
   {
     "name": "Nicolas Tsai",
-    "role": "Publicist",
-    "bio": "Social media and events coordination.",
+    "role": "Social Media and Outreach",
+    "photo": "/photos/team/nicolas-tsai.avif",
+    "bio": "Runs RAEA's Instagram and public presence, announcing meetings, events, and tours. Helps organize outreach with schools and community partners, from STEM volunteering to elementary-school workshops.",
     "confirmed": true
   }
 ]
