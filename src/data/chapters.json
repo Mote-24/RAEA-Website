@@ -79,14 +79,5 @@
     "active": true,
     "school": "Beckman High School",
     "city": "Irvine, CA"
-  },
-  {
-    "school": "Crean Lutheran High School",
-    "city": "California",
-    "status": "Chapter",
-    "lead": "Isaac Choi",
-    "email": "",
-    "instagram": "",
-    "active": true
   }
 ]
