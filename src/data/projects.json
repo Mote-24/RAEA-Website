@@ -1,0 +1,85 @@
+[
+  {
+    "slug": "balsa-wood-glider",
+    "sheet": "PRJ-01",
+    "title": "Balsa Wood Glider Project",
+    "status": "Completed",
+    "summary": "Students designed and assembled balsa wood gliders while learning how aircraft design affects flight performance.",
+    "detail": "Members worked through the fundamentals of aerodynamics, stability, lift, drag, and weight, then took their airframes to flight testing and iterated on what the results showed.",
+    "process": ["Design", "Build", "Test", "Improve", "Compete"],
+    "specs": [
+      { "k": "Skills",      "v": "Aerodynamics, stability, flight testing, design iteration, construction, teamwork" },
+      { "k": "Competition", "v": "Longest distance, longest flight, design and creativity" },
+      { "k": "Recognition", "v": "Certified by Cal State Fresno; awarded by UCLA's Aerospace Club" }
+    ]
+  },
+  {
+    "slug": "balloon-rocket-steam",
+    "sheet": "PRJ-02",
+    "title": "Balloon Rocket STEAM Project",
+    "status": "Completed / Ongoing",
+    "summary": "Students built balloon-powered rockets and tested how design choices affected performance.",
+    "detail": "The project also runs as RAEA's outreach workshop with America On Track, where younger students build and race their own rockets.",
+    "process": ["Build", "Test", "Compete", "Reflect"],
+    "specs": [
+      { "k": "Concepts", "v": "Thrust, Newton's Third Law, acceleration, motion, engineering design" },
+      { "k": "Used in",  "v": "Community outreach with America On Track" }
+    ]
+  },
+  {
+    "slug": "tarc-2027-rocket",
+    "sheet": "PRJ-03",
+    "title": "TARC 2027 Rocket Build",
+    "status": "Active",
+    "summary": "RAEA is designing and fabricating a competition rocket for the Team America Rocketry Challenge (TARC) 2027.",
+    "detail": "This is an active, in-progress project and RAEA's most advanced engineering effort to date.",
+    "process": ["Simulate", "Design", "Fabricate", "Test", "Fly"],
+    "specs": [
+      { "k": "CAD",       "v": "TinkerCAD" },
+      { "k": "Printing",  "v": "Bambu A1 Mini" },
+      { "k": "Airframe",  "v": "BT-80 to BT-70 transition tube fabrication" },
+      { "k": "Structure", "v": "Fin can and nose cone development" },
+      { "k": "Hardware",  "v": "Heat-set inserts, M6 socket cap screws" },
+      { "k": "Areas",     "v": "Rocket design, simulation, flight performance, electronics, recovery systems, engineering constraints" }
+    ]
+  },
+  {
+    "slug": "openrocket-workshops",
+    "sheet": "PRJ-04",
+    "title": "OpenRocket Workshops",
+    "status": "Completed / Ongoing",
+    "summary": "Students learn to design rockets digitally, simulate flights, analyze stability, explore motor choices, and understand performance before physical testing.",
+    "detail": "Co-hosted with the UCI AIAA Student Branch, connecting high school students directly with university-level aerospace engineering.",
+    "process": ["Model", "Simulate", "Analyze", "Refine"],
+    "specs": [
+      { "k": "Software",  "v": "OpenRocket" },
+      { "k": "Co-hosted", "v": "UCI AIAA Student Branch" }
+    ]
+  },
+  {
+    "slug": "openvsp-workshops",
+    "sheet": "PRJ-05",
+    "title": "OpenVSP Workshops",
+    "status": "Completed / Ongoing",
+    "summary": "Students explore aircraft design using NASA's OpenVSP software.",
+    "detail": "Sessions move from wing and fuselage geometry to full aircraft configuration.",
+    "process": ["Sketch", "Model", "Evaluate"],
+    "specs": [
+      { "k": "Software", "v": "OpenVSP (NASA)" },
+      { "k": "Concepts", "v": "Aircraft geometry, wings, fuselage, aerodynamics, aircraft configuration" }
+    ]
+  },
+  {
+    "slug": "cad-prototyping",
+    "sheet": "PRJ-06",
+    "title": "CAD & Prototyping",
+    "status": "Ongoing",
+    "summary": "RAEA incorporates CAD, 3D printing, prototyping, mechanical design, and fabrication.",
+    "detail": "Students learn how digital designs become physical components, and how tolerance, material, and assembly decide whether a part works.",
+    "process": ["Model", "Print", "Fit", "Revise"],
+    "specs": [
+      { "k": "Tools",  "v": "TinkerCAD, Bambu A1 Mini" },
+      { "k": "Output", "v": "Mechanical parts, fixtures, airframe components" }
+    ]
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "category": "Tours",
+    "blurb": "NASA JPL, Pasadena.",
+    "plates": [
+      { "src": "/photos/jpl-letters.avif", "caption": "Members at the JPL letters on the laboratory campus", "event": "JPL Tour", "date": "11 Nov 2025", "location": "NASA JPL, Pasadena" },
+      { "src": "/photos/jpl-cleanroom.avif", "caption": "Spacecraft Assembly Facility, seen from the visitor gallery", "event": "JPL Tour", "date": "11 Nov 2025", "location": "NASA JPL, Pasadena" },
+      { "src": "/photos/jpl-control.avif", "caption": "Charles Elachi Mission Control Center", "event": "JPL Tour", "date": "11 Nov 2025", "location": "NASA JPL, Pasadena" },
+      { "src": "", "caption": "[INSERT photo] VAST Space facility", "event": "VAST Space Tour", "date": "[INSERT]", "location": "Long Beach, CA" }
+    ]
+  },
+  {
+    "category": "Projects",
+    "blurb": "Balsa gliders, rocketry, competition builds.",
+    "plates": [
+      { "src": "/photos/glider-launch.avif", "caption": "A balsa glider loaded on its launcher before a test flight", "event": "Balsa Wood Glider Competition", "date": "18 Mar 2026", "location": "Irvine High School" },
+      { "src": "/photos/glider-awards.avif", "caption": "Certificates of achievement for the best-performing glider", "event": "Balsa Wood Glider Competition", "date": "18 Mar 2026", "location": "Irvine High School" },
+      { "src": "/photos/rocket-field.avif", "caption": "A member-built rocket on the pad before launch", "event": "Rocket launch day", "date": "6 Apr 2025", "location": "Irvine, CA" },
+      { "src": "", "caption": "[INSERT photo] TARC 2027 airframe components", "event": "TARC 2027 Rocket Build", "date": "[INSERT]", "location": "Irvine High School" }
+    ]
+  },
+  {
+    "category": "Workshops",
+    "blurb": "Rocket design software, model builds, UCI AIAA sessions.",
+    "plates": [
+      { "src": "/photos/workshop-rockets.avif", "caption": "Members with their model rockets alongside the UCI AIAA Student Branch", "event": "Rocketry workshop with UCI AIAA", "date": "26 Feb 2026", "location": "Irvine High School" },
+      { "src": "/photos/workshop-room.avif", "caption": "Design software session, airframe geometry on the projector", "event": "Design software workshop", "date": "26 Feb 2026", "location": "Irvine High School" }
+    ]
+  },
+  {
+    "category": "Outreach",
+    "blurb": "America On Track, balloon rockets, elementary activities.",
+    "plates": [
+      { "src": "/photos/outreach-awards.avif", "caption": "RAEA presenters after the Balloon Rockets workshop", "event": "America On Track Outreach", "date": "22 Jan 2026", "location": "America On Track" },
+      { "src": "/photos/outreach-build.avif", "caption": "A student decorating a balloon rocket before testing", "event": "America On Track Outreach", "date": "22 Jan 2026", "location": "America On Track" }
+    ]
+  },
+  {
+    "category": "Club Life",
+    "blurb": "Club fair, meetings, the board.",
+    "plates": [
+      { "src": "/photos/clubfair.avif", "caption": "The RAEA table at the Irvine High School club fair", "event": "Club Fair", "date": "16 Sep 2025", "location": "Irvine High School" },
+      { "src": "", "caption": "[INSERT photo] Chapter meeting", "event": "[INSERT]", "date": "[INSERT]", "location": "Irvine High School" }
+    ]
+  }
+]

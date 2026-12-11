@@ -1,0 +1,18 @@
+[
+  {
+    "school": "Irvine High School",
+    "city": "Irvine, CA",
+    "status": "Founding chapter",
+    "established": "Est. 2025",
+    "founder": "",
+    "active": true
+  },
+  {
+    "school": "Yorba Linda High School",
+    "city": "Yorba Linda, CA",
+    "status": "In development — founding in progress",
+    "established": "Fall 2026",
+    "founder": "Albert Lee",
+    "active": false
+  }
+]

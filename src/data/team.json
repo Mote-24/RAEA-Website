@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Neel Mehta",
+    "role": "President",
+    "bio": "President and co-founder of the Irvine High School RAEA chapter. Focus: organization growth, aerospace education, partnerships, chapter expansion, outreach, and project development.",
+    "confirmed": true
+  },
+  {
+    "name": "Arnav [INSERT Last Name]",
+    "role": "Co-President",
+    "bio": "Co-leads RAEA alongside the President. Oversees project development, membership strategy, and chapter expansion.",
+    "confirmed": true
+  },
+  { "name": "[INSERT]", "role": "Vice President", "bio": "", "confirmed": false },
+  { "name": "[INSERT]", "role": "Secretary", "bio": "", "confirmed": false },
+  { "name": "[INSERT]", "role": "Treasurer", "bio": "", "confirmed": false },
+  { "name": "[INSERT]", "role": "Engineering Lead", "bio": "", "confirmed": false },
+  { "name": "[INSERT]", "role": "Projects Lead", "bio": "", "confirmed": false },
+  { "name": "[INSERT]", "role": "Outreach Lead", "bio": "", "confirmed": false },
+  { "name": "[INSERT]", "role": "Communications Lead", "bio": "Social media and events coordination.", "confirmed": false },
+  { "name": "[INSERT]", "role": "Chapter Presidents", "bio": "Listed as chapters are established.", "confirmed": false }
+]

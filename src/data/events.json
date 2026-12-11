@@ -1,0 +1,54 @@
+{
+  "upcoming": [],
+  "past": [
+    {
+      "name": "JPL Tour",
+      "category": "Tour",
+      "cadence": "Annual",
+      "location": "NASA Jet Propulsion Laboratory",
+      "description": "Members visit JPL to learn about aerospace engineering, space exploration, robotics, planetary science, mission engineering, and aerospace careers."
+    },
+    {
+      "name": "America On Track Outreach",
+      "category": "Outreach",
+      "cadence": "Annual",
+      "location": "Culverdale + Wilson sites",
+      "description": "Balloon Rocket STEAM workshop delivered to elementary and teen students."
+    },
+    {
+      "name": "UCI AIAA OpenRocket Workshop",
+      "category": "Workshop",
+      "cadence": "Workshop",
+      "location": "Co-hosted with UCI AIAA Student Branch",
+      "description": "Rocket design and flight simulation taught alongside university aerospace students."
+    },
+    {
+      "name": "Discovery Cube Volunteering",
+      "category": "Outreach",
+      "cadence": "Community",
+      "location": "Discovery Cube Orange County",
+      "description": "Members volunteer at the science center supporting hands-on exhibits and visitors."
+    },
+    {
+      "name": "VAST Space Tour",
+      "category": "Tour",
+      "cadence": "Industry Tour",
+      "location": "Long Beach, California",
+      "description": "Facility tour covering commercial spaceflight, Haven-1 space station development, and aerospace manufacturing."
+    },
+    {
+      "name": "Balsa Wood Glider Build & Competition",
+      "category": "Project",
+      "cadence": "Project",
+      "location": "Irvine High School",
+      "description": "Design, build, test, and compete: longest distance, longest airtime, and creative design."
+    },
+    {
+      "name": "ASAT Conference at UCI",
+      "category": "Conference",
+      "cadence": "Conference",
+      "location": "University of California, Irvine",
+      "description": "Attended alongside Andrea and UCI AIAA representatives."
+    }
+  ]
+}
